@@ -14,7 +14,7 @@
         "axios": "^1.6.7",
         "commander": "^11.1.0",
         "dotenv": "^16.4.4",
-        "express": "^4.18.2",
+        "express": "^4.22.2",
         "ml-matrix": "^6.10.4",
         "ndjson": "^2.0.0",
         "plotly.js": "^2.29.0"
